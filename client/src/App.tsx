@@ -275,21 +275,6 @@ function Band({
   )
 }
 
-function Steps({ current, label }: { current: number; label: string }) {
-  return (
-    <div className="steps" role="img" aria-label={`Step ${current} of 5: ${label}`}>
-      <div className="steps-bar">
-        {[1, 2, 3, 4, 5].map((n) => (
-          <span key={n} className={n <= current ? 'done' : ''} />
-        ))}
-      </div>
-      <span>
-        Step {current} of 5 · {label}
-      </span>
-    </div>
-  )
-}
-
 function SetupCard() {
   const { setProfile } = useStore()
   const [error, setError] = useState('')
@@ -314,7 +299,7 @@ function SetupCard() {
         <div className="form-row">
           <label>
             Course
-            <input name="course" placeholder="e.g. B.Tech Computer Science" required />
+            <input name="course" placeholder="e.g. B.Tech CSE" required />
           </label>
           <label className="year">
             Year
@@ -371,9 +356,14 @@ function StudentId({ go }: { go: Go }) {
       </div>
       {skills.length ? (
         <ul className="tags" aria-label="Skills on your card">
-          {skills.map((s) => (
+          {skills.slice(0, 3).map((s) => (
             <li key={s}>{s}</li>
           ))}
+          {skills.length > 3 && (
+            <li className="more" title={skills.slice(3).join(', ')}>
+              +{skills.length - 3} more
+            </li>
+          )}
         </ul>
       ) : (
         <p className="id-empty">No skills yet. Add a project and we’ll find the skills it shows.</p>
@@ -455,7 +445,6 @@ function RoleCard({ role, onOpen, extra }: { role: Role; onOpen: () => void; ext
 function Home({ go }: ScreenProps) {
   const { profile, projects } = useStore()
   const matches = useMatches()
-  const chips = ['Beginner-friendly', 'Remote', 'Paid', 'Web', 'Data']
   return (
     <Shell screen="home" go={go}>
       <Band
@@ -487,24 +476,16 @@ function Home({ go }: ScreenProps) {
       <main className="content overlap">
         <StudentId go={go} />
         <section className="block">
-          <div className="block-head">
-            <div>
+          <div>
+            <div className="block-head">
               <h2>Roles your card opens</h2>
-              <p>
-                {projects.length ? 'Matched to the skills on your card' : 'Add a project to see which roles fit'} ·
-                sample listings
-              </p>
-            </div>
-            <button className="link-btn" onClick={() => go('search')}>
-              See all {roles.length}
-            </button>
-          </div>
-          <div className="chips chips-scroll" role="group" aria-label="Filter roles">
-            {chips.map((chip, i) => (
-              <button className="chip" aria-pressed={i === 0} key={chip} onClick={() => go('search')}>
-                {chip}
+              <button className="link-btn" onClick={() => go('search')}>
+                See all {roles.length}
               </button>
-            ))}
+            </div>
+            <p className="block-sub">
+              {projects.length ? 'Matched to your card' : 'Add a project to see which roles fit'} · sample listings
+            </p>
           </div>
           <div className="role-list">
             {matches.slice(0, 2).map(({ role }) => (
@@ -1064,6 +1045,11 @@ function Detail({ go, roleId }: ScreenProps) {
             )}
           </div>
         </section>
+        <div className="sticky-cta">
+          <button className="btn btn-primary wide" onClick={() => go('checklist', role.id)}>
+            Start application <Icon name="arrow" size={18} />
+          </button>
+        </div>
 
         <section className="prose">
           <h2>Role summary</h2>
@@ -1091,11 +1077,6 @@ function Detail({ go, roleId }: ScreenProps) {
             </blockquote>
           </section>
         )}
-        <div className="sticky-cta">
-          <button className="btn btn-primary wide" onClick={() => go('checklist', role.id)}>
-            Start application <Icon name="arrow" size={18} />
-          </button>
-        </div>
       </main>
     </Shell>
   )
@@ -1112,7 +1093,6 @@ function Checklist({ go, roleId }: ScreenProps) {
     <Shell screen="checklist" go={go}>
       <Band title="Application checklist" back={() => go('detail', role.id)} />
       <main className="content">
-        <Steps current={4} label="Apply" />
         <div className="intro">
           <h2 className="h-lg">Get ready to apply</h2>
           <p>

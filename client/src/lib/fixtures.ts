@@ -11,7 +11,7 @@ export const where = (r: Role) =>
 export const months = (r: Role) => `${Math.round(r.durationWeeks / 4)} months`
 
 export function checked(r: Role, now = new Date()) {
-  if (!r.lastVerifiedAt) return 'Not yet'
+  if (!r.lastVerifiedAt) return 'Pending check'
   const days = Math.round((now.getTime() - new Date(r.lastVerifiedAt).getTime()) / 86_400_000)
   return days <= 0 ? 'Today' : days === 1 ? 'Yesterday' : `${days} days ago`
 }
