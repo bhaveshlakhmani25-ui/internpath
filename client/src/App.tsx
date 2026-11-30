@@ -1637,7 +1637,7 @@ function Admin({ go }: ScreenProps) {
                         </span>
                       ) : (
                         <span className="pending">
-                          <Icon name="clock" size={15} /> Pending
+                          <Icon name="clock" size={15} /> Pending check
                         </span>
                       )}
                     </td>

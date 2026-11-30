@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "title": "Design System: InternPath",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Institution Navy",
+        "canonical": "#1b2660",
+        "tonalRamp": [
+          "#11183c",
+          "#1d2967",
+          "#293a93",
+          "#364cbf",
+          "#5c6ed1",
+          "#8895dd",
+          "#b7c0eb",
+          "#ebedf9"
+        ]
+      },
+      "navy-2": {
+        "role": "primary",
+        "displayName": "Hover Navy",
+        "canonical": "#26337a",
+        "tonalRamp": [
+          "#12183a",
+          "#1f2a65",
+          "#2d3c90",
+          "#3a4ebb",
+          "#6071cd",
+          "#8a97db",
+          "#b9c0e9",
+          "#eceef9"
+        ]
+      },
+      "navy-ink": {
+        "role": "primary",
+        "displayName": "Band Ink",
+        "canonical": "#c9cff0",
+        "tonalRamp": [
+          "#11173c",
+          "#1d2868",
+          "#293994",
+          "#354bc0",
+          "#5b6ed2",
+          "#8795de",
+          "#b7bfeb",
+          "#ebedf9"
+        ]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Lanyard Gold",
+        "canonical": "#e3a52b",
+        "tonalRamp": [
+          "#443009",
+          "#75530f",
+          "#a77616",
+          "#d8991d",
+          "#e7b146",
+          "#edc678",
+          "#f4ddae",
+          "#fcf5e8"
+        ]
+      },
+      "good": {
+        "role": "tertiary",
+        "displayName": "Good Fit Green",
+        "canonical": "#1d6b45",
+        "tonalRamp": [
+          "#103c27",
+          "#1c6843",
+          "#289460",
+          "#34c17c",
+          "#5ad298",
+          "#87deb4",
+          "#b7ebd2",
+          "#ebfaf2"
+        ]
+      },
+      "good-soft": {
+        "role": "tertiary",
+        "displayName": "Good Fit Tint",
+        "canonical": "#e3f1e9",
+        "tonalRamp": [
+          "#1a3324",
+          "#2c583f",
+          "#3f7e5a",
+          "#52a375",
+          "#74b991",
+          "#99ccaf",
+          "#c2e0cf",
+          "#eef6f2"
+        ]
+      },
+      "learn": {
+        "role": "tertiary",
+        "displayName": "Learning Amber",
+        "canonical": "#f2b84b",
+        "tonalRamp": [
+          "#473005",
+          "#7c5409",
+          "#b0770d",
+          "#e49b10",
+          "#f1b23c",
+          "#f5c770",
+          "#f9dda9",
+          "#fdf6e7"
+        ]
+      },
+      "learn-ink": {
+        "role": "tertiary",
+        "displayName": "Learning Ink",
+        "canonical": "#3a2600",
+        "tonalRamp": [
+          "#4c3200",
+          "#855700",
+          "#bd7c00",
+          "#f5a000",
+          "#ffb72e",
+          "#ffca66",
+          "#ffdfa3",
+          "#fff6e5"
+        ]
+      },
+      "learn-text": {
+        "role": "tertiary",
+        "displayName": "Learning Text",
+        "canonical": "#7a4a00",
+        "tonalRamp": [
+          "#4c2e00",
+          "#855000",
+          "#bd7200",
+          "#f59400",
+          "#ffad2e",
+          "#ffc366",
+          "#ffdba3",
+          "#fff5e5"
+        ]
+      },
+      "learn-soft": {
+        "role": "tertiary",
+        "displayName": "Learning Tint",
+        "canonical": "#fbf0d9",
+        "tonalRamp": [
+          "#453107",
+          "#78550d",
+          "#ab7912",
+          "#dd9d17",
+          "#ebb442",
+          "#f0c875",
+          "#f6deac",
+          "#fdf6e8"
+        ]
+      },
+      "not": {
+        "role": "tertiary",
+        "displayName": "Not Yet Brick",
+        "canonical": "#a63d2b",
+        "tonalRamp": [
+          "#3d1610",
+          "#69271b",
+          "#963727",
+          "#c24732",
+          "#d46b59",
+          "#e09385",
+          "#ecbeb6",
+          "#faedeb"
+        ]
+      },
+      "not-soft": {
+        "role": "tertiary",
+        "displayName": "Not Yet Tint",
+        "canonical": "#f7e4e0",
+        "tonalRamp": [
+          "#3d1810",
+          "#69291b",
+          "#963a27",
+          "#c34b32",
+          "#d46e59",
+          "#e09585",
+          "#ecbfb6",
+          "#faedeb"
+        ]
+      },
+      "ground": {
+        "role": "neutral",
+        "displayName": "Laminate Grey",
+        "canonical": "#e9ecf4",
+        "tonalRamp": [
+          "#192033",
+          "#2c3858",
+          "#3f507e",
+          "#5268a3",
+          "#7487b9",
+          "#99a7cc",
+          "#c2cae0",
+          "#eef0f6"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card Stock",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#969696",
+          "#b2b2b2",
+          "#d1d1d1",
+          "#f2f2f2"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#141a3a",
+        "tonalRamp": [
+          "#141939",
+          "#222c63",
+          "#303f8c",
+          "#3f52b6",
+          "#6474c9",
+          "#8d99d8",
+          "#bbc2e7",
+          "#eceef8"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#4b5270",
+        "tonalRamp": [
+          "#1f222e",
+          "#353a4f",
+          "#4c5371",
+          "#626b93",
+          "#828aab",
+          "#a3a9c2",
+          "#c8cbda",
+          "#f0f1f5"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#d3d8e6",
+        "tonalRamp": [
+          "#1c2131",
+          "#303a55",
+          "#445278",
+          "#596a9c",
+          "#7a89b3",
+          "#9da9c8",
+          "#c4cbde",
+          "#eff1f6"
+        ]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "canonical": "#e6e9f1",
+        "tonalRamp": [
+          "#1b2131",
+          "#303a55",
+          "#445279",
+          "#586b9d",
+          "#7989b4",
+          "#9da9c8",
+          "#c4cbde",
+          "#eff1f6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Screen h1: greeting on the band, role title, admin title. --t5."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2, screen intro, admin figures. --t4."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and row titles, buttons, band title. --t3 bold."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and inputs; prose caps at 68ch. --t3."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Secondary text, field values (bold), chips, tags, lanyard, match cells. --t2."
+      },
+      "label": {
+        "displayName": "Field label",
+        "purpose": "Uppercase 0.08em only for label:value dt, table headers and the stage scale; plain 12px for small meta. --t1. Never an eyebrow."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 1px 2px #141a3a14, 0 6px 18px #141a3a12",
+        "purpose": "--shadow: role cards, panels, row lists, ID match, tracker rows, feed, tables."
+      },
+      {
+        "name": "id-card",
+        "value": "0 2px 4px #141a3a1f, 0 18px 40px #141a3a24",
+        "purpose": "The student ID card only."
+      },
+      {
+        "name": "inset-card",
+        "value": "0 1px 2px #141a3a0f",
+        "purpose": "The two cards inside the match grid."
+      },
+      {
+        "name": "slot",
+        "value": "inset 0 1px 2px #141a3a33",
+        "purpose": "The ID card's punched lanyard slot."
+      },
+      {
+        "name": "knob",
+        "value": "0 1px 3px #141a3a40",
+        "purpose": "Switch thumb."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 3px solid var(--navy, #1b2660); outline-offset: 2px; border-radius: 6px",
+        "purpose": "Global :focus-visible: navy 3px ring on light surfaces (about 13:1 on white), gold inside the navy band, rail and beginners block (6.5:1)."
+      },
+      {
+        "name": "field-focus",
+        "value": "border-color: var(--navy); box-shadow: 0 0 0 3px #1b26602e",
+        "purpose": "Inputs, textareas and selects on focus."
+      },
+      {
+        "name": "band-search-focus",
+        "value": "0 0 0 3px var(--gold)",
+        "purpose": "Search field inside the navy band, on focus-within."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "--ease: every transition and the match entrance."
+      },
+      {
+        "name": "press",
+        "value": "transform 0.15s",
+        "purpose": "Button :active translateY(1px)."
+      },
+      {
+        "name": "fill",
+        "value": "background 0.2s",
+        "purpose": "Chips, buttons, checkboxes, switch track."
+      },
+      {
+        "name": "knob",
+        "value": "transform 0.25s",
+        "purpose": "Switch thumb slide (20px)."
+      },
+      {
+        "name": "progress",
+        "value": "width 0.5s",
+        "purpose": "Progress fill."
+      },
+      {
+        "name": "id-match-entrance",
+        "value": "card-in-left / card-in-right 0.7s (14px, role card from saturate 0.3); row-in 0.6s (6px), delay 120ms + 70ms per row",
+        "purpose": "The one entrance: the two cards slide together on the role page."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion: reduce) { animation: none; transition: none }",
+        "purpose": "Removes every animation and transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "0px",
+        "note": "480px centered column, fixed tabbar, navy band"
+      },
+      {
+        "name": "desktop",
+        "value": "960px",
+        "note": "248px navy rail with 6px gold lanyard edge, content max 880px, two-column role list, shared stage scale"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action per screen: Start application, Save, Find more internships.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Start application <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></button>",
+      "css": ".ds-btn { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 0 18px; border-radius: 12px; font: 700 16px 'Atkinson Hyperlegible', ui-sans-serif, system-ui, sans-serif; border: 0; cursor: pointer; transition: transform .15s cubic-bezier(0.16,1,0.3,1), background .2s cubic-bezier(0.16,1,0.3,1); } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 3px solid var(--navy, #1b2660); outline-offset: 2px; } .ds-btn-primary { background: var(--navy, #1b2660); color: #fff; } .ds-btn-primary:hover { background: var(--navy-2, #26337a); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A second action beside a primary one, and the upload label on the résumé panel.",
+      "html": "<button class=\"ds-btn-secondary\">Upload résumé</button>",
+      "css": ".ds-btn-secondary { min-height: 48px; padding: 0 18px; border-radius: 12px; font: 700 16px 'Atkinson Hyperlegible', ui-sans-serif, sans-serif; background: var(--card, #fff); color: var(--navy, #1b2660); border: 1.5px solid var(--navy, #1b2660); cursor: pointer; transition: background .2s cubic-bezier(0.16,1,0.3,1); } .ds-btn-secondary:hover { background: var(--line-soft, #e6e9f1); } .ds-btn-secondary:focus-visible { outline: 3px solid var(--navy, #1b2660); outline-offset: 2px; }"
+    },
+    {
+      "name": "Filter Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Toggle filters on search. A pressed chip goes to navy.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">Remote</button><button class=\"ds-chip\" aria-pressed=\"false\">Paid</button></div>",
+      "css": ".ds-chips { display: flex; gap: 8px; } .ds-chip { min-height: 40px; padding: 0 14px; border-radius: 99px; background: var(--card, #fff); border: 1px solid var(--line, #d3d8e6); color: var(--ink, #141a3a); font: 400 14px 'Atkinson Hyperlegible', sans-serif; cursor: pointer; transition: background .2s cubic-bezier(0.16,1,0.3,1); } .ds-chip:hover { border-color: var(--navy, #1b2660); } .ds-chip[aria-pressed='true'] { background: var(--navy, #1b2660); border-color: var(--navy, #1b2660); color: #fff; font-weight: 700; } .ds-chip:focus-visible { outline: 3px solid var(--navy, #1b2660); outline-offset: 2px; }"
+    },
+    {
+      "name": "Field Input",
+      "kind": "input",
+      "refersTo": "field-input",
+      "description": "Labelled text field. Focus is a navy border with a navy-tint glow, not the gold ring.",
+      "html": "<label class=\"ds-label\">Project name<input class=\"ds-input\" placeholder=\"e.g. Club website\"></label>",
+      "css": ".ds-label { display: grid; gap: 6px; font: 700 14px 'Atkinson Hyperlegible', sans-serif; color: var(--ink, #141a3a); } .ds-input { font: 400 16px 'Atkinson Hyperlegible', sans-serif; color: var(--ink, #141a3a); border: 1.5px solid var(--line, #d3d8e6); border-radius: 10px; padding: 11px 12px; background: #fbfcfe; } .ds-input::placeholder { color: #5d647f; } .ds-input:focus { outline: none; border-color: var(--navy, #1b2660); box-shadow: 0 0 0 3px #1b26602e; }"
+    },
+    {
+      "name": "Role Card with Fit Lanyard",
+      "kind": "card",
+      "refersTo": "role-card",
+      "description": "A role card led by its fit lanyard band, with fixed Stipend / Where / Checked fields.",
+      "html": "<article class=\"ds-role\"><div class=\"ds-lanyard ds-fit-learning\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"6\"/></svg><strong>Possible with learning</strong><span>1 essential skill to learn</span></div><div class=\"ds-role-body\"><span class=\"ds-logo\">N</span><div><h3>Web Development Intern</h3><p>Northstar Labs</p></div></div><dl class=\"ds-fields\"><div><dt>Stipend</dt><dd>₹12,000/mo</dd></div><div><dt>Where</dt><dd>Remote</dd></div><div><dt>Checked</dt><dd>Pending check</dd></div></dl></article>",
+      "css": ".ds-role { width: 340px; background: var(--card, #fff); border-radius: 14px; box-shadow: 0 1px 2px #141a3a14, 0 6px 18px #141a3a12; overflow: hidden; font-family: 'Atkinson Hyperlegible', sans-serif; font-variant-numeric: tabular-nums; color: var(--ink, #141a3a); } .ds-lanyard { display: flex; align-items: center; gap: 8px; padding: 9px 14px; font-size: 14px; color: #fff; } .ds-lanyard span { margin-left: auto; font-size: 12px; opacity: .95; } .ds-fit-good { background: var(--good, #1d6b45); } .ds-fit-learning { background: var(--learn, #f2b84b); color: var(--learn-ink, #3a2600); } .ds-fit-notyet { background: var(--not, #a63d2b); } .ds-role-body { display: grid; grid-template-columns: 44px 1fr; gap: 12px; padding: 14px 14px 10px; } .ds-role-body h3 { margin: 0; font-size: 16px; } .ds-role-body p { margin: 0; font-size: 14px; color: var(--muted, #4b5270); } .ds-logo { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 10px; background: var(--ground, #e9ecf4); border: 1px solid var(--line, #d3d8e6); color: var(--navy, #1b2660); font-weight: 700; } .ds-fields { margin: 0 14px 14px; padding: 10px 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; border-top: 1px dashed var(--line, #d3d8e6); border-bottom: 1px dashed var(--line, #d3d8e6); } .ds-fields dt { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #4b5270); } .ds-fields dd { margin: 0; font-size: 14px; font-weight: 700; }"
+    },
+    {
+      "name": "Student ID Card",
+      "kind": "custom",
+      "refersTo": "id-card",
+      "description": "The student's own card: gold stripe, slot notch, photo tile, field list, tags and barcode foot. The only deep shadow.",
+      "html": "<article class=\"ds-id\"><div class=\"ds-id-stripe\"></div><div class=\"ds-id-body\"><span class=\"ds-id-photo\">TS</span><dl class=\"ds-id-fields\"><div><dt>Student</dt><dd>Test Student</dd></div><div><dt>Course</dt><dd>B.Tech CSE · Year 2</dd></div><div><dt>Evidence</dt><dd>2 projects · 6 skills</dd></div></dl></div><div class=\"ds-id-foot\"><svg width=\"92\" height=\"26\" viewBox=\"0 0 46 28\" preserveAspectRatio=\"none\" aria-hidden=\"true\"><path fill=\"#141a3a\" d=\"M0 0h2v28H0zM4 0h1v28H4zM7 0h3v28H7zM12 0h1v28h-1zM15 0h2v28h-2zM19 0h1v28h-1zM22 0h3v28h-3zM27 0h1v28h-1zM30 0h2v28h-2zM34 0h1v28h-1zM37 0h3v28h-3zM42 0h1v28h-1zM44 0h2v28h-2z\"/></svg><span class=\"ds-id-no\">IP879405</span></div></article>",
+      "css": ".ds-id { position: relative; width: 340px; background: var(--card, #fff); border-radius: 18px; box-shadow: 0 2px 4px #141a3a1f, 0 18px 40px #141a3a24; overflow: hidden; font-family: 'Atkinson Hyperlegible', sans-serif; color: var(--ink, #141a3a); } .ds-id::before { content: ''; position: absolute; top: 14px; left: 50%; width: 44px; height: 8px; margin-left: -22px; border-radius: 99px; background: var(--ground, #e9ecf4); box-shadow: inset 0 1px 2px #141a3a33; } .ds-id-stripe { height: 8px; background: var(--gold, #e3a52b); } .ds-id-body { display: grid; grid-template-columns: 76px 1fr; gap: 14px; padding: 28px 16px 14px; } .ds-id-photo { width: 76px; height: 92px; border-radius: 10px; display: grid; place-items: center; font-size: 28px; font-weight: 700; color: var(--navy, #1b2660); background: linear-gradient(160deg, #e4e8f4, #c9d0e6); border: 1px solid var(--line, #d3d8e6); } .ds-id-fields { margin: 0; display: grid; gap: 6px; } .ds-id-fields dt { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted, #4b5270); } .ds-id-fields dd { margin: 0; font-size: 14px; font-weight: 700; } .ds-id-foot { display: flex; align-items: center; gap: 12px; padding: 10px 16px 14px; border-top: 1px dashed var(--line, #d3d8e6); } .ds-id-no { font-size: 12px; letter-spacing: .08em; color: var(--muted, #4b5270); }"
+    },
+    {
+      "name": "ID Match Row",
+      "kind": "custom",
+      "refersTo": "id-match",
+      "description": "One aligned skill row of the two-card match: evidence on your card, a mark in the gutter, the skill on the role card.",
+      "html": "<div class=\"ds-match\"><span class=\"ds-cell ds-you\">Shown in <strong>Club website</strong></span><span class=\"ds-mark ds-yes\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l5 5 9-10\"/></svg></span><span class=\"ds-cell\"><strong>Git</strong><small>Essential</small></span><span class=\"ds-cell ds-you\">Not on your card yet</span><span class=\"ds-mark ds-no\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg></span><span class=\"ds-cell\"><strong>SQL</strong><small>Essential</small></span><span class=\"ds-cell ds-you\">Learn on the job</span><span class=\"ds-mark ds-later\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"6\"/></svg></span><span class=\"ds-cell\"><strong>Testing</strong><small>Learnable</small></span></div>",
+      "css": ".ds-match { width: 380px; display: grid; grid-template-columns: 1fr 34px 1fr; font-family: 'Atkinson Hyperlegible', sans-serif; font-size: 14px; color: var(--ink, #141a3a); } .ds-cell { display: grid; align-content: center; min-height: 56px; padding: 10px 12px; border-top: 1px solid var(--line-soft, #e6e9f1); background: #fbfcfe; } .ds-cell small { font-size: 12px; color: var(--muted, #4b5270); } .ds-you { color: var(--muted, #4b5270); } .ds-mark { align-self: center; justify-self: center; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; } .ds-yes { background: var(--good, #1d6b45); color: #fff; } .ds-no { background: var(--not-soft, #f7e4e0); color: var(--not, #a63d2b); border: 1.5px solid var(--not, #a63d2b); } .ds-later { background: var(--ground, #e9ecf4); color: var(--muted, #4b5270); }"
+    },
+    {
+      "name": "Tracker Stage Line",
+      "kind": "custom",
+      "refersTo": "stage-line",
+      "description": "Four stages on one shared baseline; reached nodes and the track between them fill navy.",
+      "html": "<ol class=\"ds-stages\"><li class=\"ds-reached\"><span class=\"ds-node\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l5 5 9-10\"/></svg></span><span>Submitted</span></li><li class=\"ds-reached\"><span class=\"ds-node\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l5 5 9-10\"/></svg></span><span>Viewed</span></li><li><span class=\"ds-node\"></span><span>Shortlisted</span></li><li><span class=\"ds-node\"></span><span>Decision</span></li></ol>",
+      "css": ".ds-stages { width: 360px; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); position: relative; font: 12px 'Atkinson Hyperlegible', sans-serif; color: var(--muted, #4b5270); } .ds-stages::before { content: ''; position: absolute; top: 11px; left: 12.5%; right: 12.5%; height: 2px; background: var(--line, #d3d8e6); } .ds-stages li { display: grid; justify-items: center; gap: 6px; position: relative; } .ds-stages li.ds-reached + li.ds-reached::before { content: ''; position: absolute; top: 11px; right: 50%; width: 100%; height: 2px; background: var(--navy, #1b2660); } .ds-node { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--card, #fff); border: 2px solid #8a92ae; position: relative; z-index: 1; box-sizing: border-box; } .ds-reached .ds-node { background: var(--navy, #1b2660); border-color: var(--navy, #1b2660); color: #fff; } .ds-reached span:last-child { color: var(--ink, #141a3a); font-weight: 700; }"
+    },
+    {
+      "name": "Switch",
+      "kind": "input",
+      "refersTo": "switch",
+      "description": "Settings toggle; on is good green.",
+      "html": "<button class=\"ds-switch\" role=\"switch\" aria-checked=\"true\" aria-label=\"Deadline reminders\"><span></span></button>",
+      "css": ".ds-switch { width: 52px; height: 32px; border: 0; padding: 0; border-radius: 99px; background: #8a92ae; position: relative; cursor: pointer; transition: background .2s cubic-bezier(0.16,1,0.3,1); } .ds-switch span { position: absolute; top: 4px; left: 4px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px #141a3a40; transition: transform .25s cubic-bezier(0.16,1,0.3,1); } .ds-switch[aria-checked='true'] { background: var(--good, #1d6b45); } .ds-switch[aria-checked='true'] span { transform: translateX(20px); } .ds-switch:focus-visible { outline: 3px solid var(--navy, #1b2660); outline-offset: 2px; }"
+    },
+    {
+      "name": "Desktop Rail Nav",
+      "kind": "nav",
+      "refersTo": "rail",
+      "description": "The navy band becomes this 248px rail from 960px; the 6px gold right edge is the lanyard stripe.",
+      "html": "<nav class=\"ds-rail\"><a class=\"ds-nav\" href=\"#\">Home</a><a class=\"ds-nav\" href=\"#\" aria-current=\"page\">Search</a><a class=\"ds-nav\" href=\"#\">Projects</a></nav>",
+      "css": ".ds-rail { width: 248px; box-sizing: border-box; display: grid; gap: 4px; padding: 22px 14px; background: var(--navy, #1b2660); border-right: 6px solid var(--gold, #e3a52b); font-family: 'Atkinson Hyperlegible', sans-serif; } .ds-nav { display: flex; align-items: center; min-height: 46px; padding: 0 12px; border-radius: 10px; font-size: 16px; color: var(--navy-ink, #c9cff0); text-decoration: none; } .ds-nav:hover { background: var(--navy-2, #26337a); color: #fff; } .ds-nav[aria-current='page'] { background: #fff; color: var(--navy, #1b2660); font-weight: 700; } .ds-nav:focus-visible { outline: 3px solid var(--navy, #1b2660); outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The College ID Card",
+    "overview": "**Creative North Star: \"The College ID Card\"**\n\nYour skills are your campus ID. The student carries a white, laminated card on a gold lanyard, issued by an institution whose navy band runs across the top of every phone screen and down the left of every laptop screen. Each role carries its own card in the same stock, and fit is read the way you would compare two IDs: held side by side, field by field. The system refuses the white-card job feed with a fit chip tacked on. Fit is the first thing a role card says, in a colored lanyard band across its top.\n\nThe world is built from a small set of physical materials: navy institution ground for chrome, laminate-grey (cool grey) for the page, white card stock with generous rounded corners for anything the student holds, and gold for the lanyard and the things that carry the eye (the active tab notch, the unread dot, selection, the keyboard focus ring). Information sits in label:value field grids with small tracked uppercase labels and tabular figures, so the same fact is always in the same place. One family, Atkinson Hyperlegible, runs at a strict five-step scale.\n\nThe density is phone-first and calm: one column, 16px gutters, cards stacked 12 to 20px apart, and 44 to 48px touch targets throughout. On a laptop the navy band becomes a sticky rail and the content column caps at 880px. Motion is one deliberate entrance, where the two cards in the ID match slide together. Everything else is a short state transition.",
+    "keyCharacteristics": [
+      "Navy band (phone) and navy rail (desktop, 960px and up) are the institution. Gold is the lanyard.",
+      "White card stock on a laminate-grey ground. Depth comes from soft ambient shadow, not borders.",
+      "Fit is a full-width lanyard band across the top of a role card, in green, amber or brick.",
+      "Label:value field grids with small caps labels, dashed perforation rules and tabular figures.",
+      "One family at five sizes: 12, 14, 16, 20, 28.",
+      "One entrance animation (the ID match). Reduced motion turns off all animation and transitions."
+    ],
+    "rules": [
+      {
+        "name": "The Lanyard Rule",
+        "body": "Gold marks belonging and position (the lanyard, the active notch, unread, focus). It never carries text and never signals fit.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fit Is Reserved Rule",
+        "body": "Green, amber and brick mean Good fit, Possible with learning and Not yet, plus their direct derivatives (has / learnable / missing, success / pending / error). No decorative use. The fit label text is exactly \"Good fit\", \"Possible with learning\" or \"Not yet\", and it always travels with its icon (check, ring, x), so color is never the only signal.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pending Check Rule",
+        "body": "\"Not yet\" belongs only to the fit label. A listing that has not been verified reads \"Pending check\" in its Checked field, never \"Not yet\" and never in brick.",
+        "section": "colors"
+      },
+      {
+        "name": "The Five Steps Rule",
+        "body": "Every size is 12, 14, 16, 20 or 28 (the --t1 to --t5 custom properties). There is no sixth step.",
+        "section": "typography"
+      },
+      {
+        "name": "The Field Label Rule",
+        "body": "Uppercase tracked 12px text exists only as the label half of a label:value pair or as a column header. It never sits above a heading as an eyebrow or kicker.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Held Object Rule",
+        "body": "Only the student's own ID card gets the deep shadow. Everything else uses the card shadow or none.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use only the five type steps (12, 14, 16, 20, 28) through --t1 to --t5.",
+      "Do lead every role card with its fit lanyard band, labelled exactly \"Good fit\", \"Possible with learning\" or \"Not yet\", with its check, ring or x icon.",
+      "Do keep role card fields fixed and in order: Stipend, Where, Checked.",
+      "Do write \"Pending check\" for an unverified listing's check status. \"Not yet\" is reserved for the fit label.",
+      "Do put facts in label:value grids with 12px uppercase 0.08em muted labels and 14px bold values.",
+      "Do use the card shadow (--shadow) for every card and keep the deep shadow for the student ID card.",
+      "Do use gold for the lanyard stripe, the rail's 6px right edge, the active tab notch, unread dots, selection and focus.",
+      "Do switch the navy band to the 248px rail at 960px and cap content at 880px.",
+      "Do remove all animation and transitions under prefers-reduced-motion."
+    ],
+    "donts": [
+      "Don't use green, amber or brick for anything except fit and its direct status derivatives.",
+      "Don't use \"Not yet\" or brick for verification status.",
+      "Don't set gold as a text color or a large fill.",
+      "Don't add a sixth type size or a second typeface.",
+      "Don't put uppercase tracked labels above headings as eyebrows or kickers. That treatment belongs only to field labels and column headers.",
+      "Don't add colored side-stripe accents to cards. The rail's gold edge is the lanyard and is the only sanctioned side stripe.",
+      "Don't add a second entrance animation. The ID match is the one moment of motion.",
+      "Don't present sample companies, quotes or stats without a sample label."
+    ]
+  }
+}

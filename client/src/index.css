@@ -98,8 +98,9 @@
   button:disabled {
     cursor: not-allowed;
   }
+  /* Navy ring on light surfaces (13:1), gold ring on the navy band and rail (6.5:1). */
   :focus-visible {
-    outline: 3px solid var(--gold);
+    outline: 3px solid var(--navy);
     outline-offset: 2px;
     border-radius: 6px;
   }
@@ -1709,9 +1710,14 @@ legend small {
   font-weight: 400;
   color: var(--muted);
 }
+.band :focus-visible,
+.rail :focus-visible,
+.who :focus-visible {
+  outline-color: var(--gold);
+}
 .attach:has(input:focus-visible) .dropzone,
 .resume-actions:has(input:focus-visible) label.btn {
-  outline: 3px solid var(--gold);
+  outline: 3px solid var(--navy);
   outline-offset: 2px;
 }
 .file-list {
