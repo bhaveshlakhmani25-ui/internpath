@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "format": "prettier --write .",
+    "format": "prettier --write . ../shared ../server --ignore-path ../.prettierignore",
     "lint": "eslint ."
   },
   "dependencies": {

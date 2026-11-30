@@ -5,7 +5,6 @@ import path from 'node:path'
 
 import siteConfiguration from './.figma/make/site.json'
 
-
 // Vite config — https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
   // .figma/make/deploy-preview passes `--mode development` for cached-preview builds.
@@ -17,11 +16,7 @@ export default defineConfig(({ mode }) => {
       sourcemap: emitSourcemaps ? 'inline' : false,
       minify: !emitSourcemaps,
     },
-    plugins: [
-react(),
-      tailwindcss(),
-      figmaSiteConfiguration(siteConfiguration),
-    ],
+    plugins: [react(), tailwindcss(), figmaSiteConfiguration(siteConfiguration)],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, './src'),
@@ -32,9 +27,7 @@ react(),
       port: parseInt(process.env.PORT || '8443'),
       strictPort: true,
       watch: {
-        ignored: [
-          '**/.figma/**',
-],
+        ignored: ['**/.figma/**'],
       },
     },
     preview: {
@@ -83,7 +76,7 @@ function figmaSiteConfiguration(config: FigmaSiteConfiguration): Plugin {
     return html.replace(`<!-- ${slotName} -->`, content)
   }
 
-  const title = config.title ?? "Figma Make App"
+  const title = config.title ?? 'Figma Make App'
   const description = config.description ?? ''
   // Imported HTML keeps its own favicon; new Makes default to the Make product icon.
   const favicon = config.icons?.icon ?? '/favicon.svg'

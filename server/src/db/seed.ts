@@ -117,4 +117,5 @@ export const internships: Internship[] = [
 // Self-check: every listed skill exists in the skills table.
 const known = new Set(skills.map((s) => s.name))
 for (const i of internships)
-  for (const s of i.skills) if (!known.has(s.skill)) throw new Error(`seed: unknown skill "${s.skill}" on internship ${i.id}`)
+  for (const s of i.skills)
+    if (!known.has(s.skill)) throw new Error(`seed: unknown skill "${s.skill}" on internship ${i.id}`)
