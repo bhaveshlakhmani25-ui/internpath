@@ -1,4 +1,5 @@
 {
+  "title": "InternPath",
   "description": "Helps college students find beginner-friendly internships, match roles to their skills, build applications, and track progress while placement teams manage listings.",
   "robots": {
     "index": false
