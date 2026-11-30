@@ -14,6 +14,8 @@ export const skills: Skill[] = [
   { id: 9, name: 'Node.js', category: 'web' },
   { id: 10, name: 'Figma', category: 'design' },
   { id: 11, name: 'Communication', category: 'soft' },
+  { id: 12, name: 'React', category: 'web' },
+  { id: 13, name: 'Testing', category: 'web' },
 ]
 
 export const internships: Internship[] = [
@@ -35,6 +37,8 @@ export const internships: Internship[] = [
       { skill: 'HTML & CSS', required: true, weight: 1 },
       { skill: 'Git', required: true, weight: 1 },
       { skill: 'JavaScript', required: true, weight: 1 },
+      { skill: 'React', required: false, weight: 0.5 },
+      { skill: 'Testing', required: false, weight: 0.5 },
     ],
   },
   {

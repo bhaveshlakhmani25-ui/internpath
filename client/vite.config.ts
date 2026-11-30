@@ -26,6 +26,8 @@ export default defineConfig(({ mode }) => {
       host: process.env.FIGMA_DEV_SERVER_HOST || '0.0.0.0',
       port: parseInt(process.env.PORT || '8443'),
       strictPort: true,
+      // The client imports shared/ and the seed listings from server/ until the API exists.
+      fs: { allow: ['..'] },
       watch: {
         ignored: ['**/.figma/**'],
       },

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "client/src/index.css"
+        ],
+        "createdAt": "2026-11-30T06:28:09.974Z",
+        "reason": "finish reviewer verdict: the 6px gold border-right is the desktop nav rail's lanyard stripe from the College ID direction contract, navigation chrome rather than a card accent"
+      }
+    ]
+  }
+}
