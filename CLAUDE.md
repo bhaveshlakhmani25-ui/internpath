@@ -26,7 +26,7 @@ client/
   index.html              shell with <!-- figma:* --> slots, filled by the figmaSiteConfiguration plugin
   src/App.tsx             every screen in one file; state-based navigation (Screen union), no router
   src/index.css           all styling: plain class names plus CSS variables, wrapped by Tailwind
-  src/lib/api.ts          the single typed fetch wrapper; screens get data only through this
+  src/lib/api.ts          the single typed fetch wrapper; once the API exists, screens get data only through this
   src/lib/fixtures.ts     display mock data, used until the API exists
 shared/types.ts           Internship and related types (the Phase 2 row shapes)
 server/src/db/seed.ts     internship seed rows (the Phase 2 DB shape)
