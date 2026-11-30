@@ -1,0 +1,245 @@
+{
+ "title": "Choose InternPath's visual world",
+ "question": "The roll picked the College ID Card world. Keep it, take an alternate, or re-roll.",
+ "options": [
+  {
+   "id": "assigned",
+   "kind": "assigned",
+   "label": "College ID Card",
+   "kicker": "THE ROLL",
+   "lineage": "the laminated campus ID every student wears on a lanyard",
+   "thesis": "Your skills are your ID card, and every role shows its own card side by side with yours.",
+   "palette": [
+    "#1d2b6b",
+    "#f6f4ee",
+    "#e3a72f",
+    "#1f7a4d",
+    "#b8432f"
+   ],
+   "materials": [
+    "laminated card stock",
+    "institution colour band",
+    "label: value field grid",
+    "barcode strip"
+   ],
+   "viewport": "A navy institution band holds the IP mark; your ID card (photo slot, name, 5 skills) sits on top; listings below are role cards whose lanyard band carries the fit label.",
+   "risk": "Turns into a costume if the punch-hole and laminate sheen take over from the data.",
+   "raised": [
+    {
+     "from": "challenger-ikeda",
+     "raise": "Every number (stipend, counts, dates) is set in tabular figures in one strict column rhythm."
+    },
+    {
+     "from": "challenger-character",
+     "raise": "Every role card keeps the same fixed fields in the same place: fit, stipend, mode, last checked."
+    },
+    {
+     "from": "challenger-saville",
+     "raise": "Nothing is labelled twice: the fit band says the label once, and the card doesn't repeat it."
+    },
+    {
+     "from": "challenger-emigre",
+     "raise": "One type family at a strict five-step scale, with no ad-hoc sizes."
+    },
+    {
+     "from": "challenger-botanical",
+     "raise": "Tracker stages sit on one shared baseline across every application, so progress compares at a glance."
+    }
+   ],
+   "html": ".impeccable/mocks/decision/assigned.html",
+   "htmlFrame": "390x844"
+  },
+  {
+   "id": "model-pick",
+   "kind": "pick",
+   "label": "PNR Status Chart",
+   "kicker": "IMPECCABLE’S PICK",
+   "lineage": "Indian Railways tickets and reservation charts",
+   "thesis": "Fit reads like booking status, from confirmed (CNF) and RAC to waitlist (WL), and every application is a PNR you can check.",
+   "palette": [
+    "#f4efe2",
+    "#2a2f8f",
+    "#c8102e",
+    "#14213d",
+    "#1f7a4d"
+   ],
+   "materials": [
+    "ticket stock",
+    "tabular seat-chart columns",
+    "printed status codes"
+   ],
+   "viewport": "A ticket-strip header with today's 'journey'; listings in chart columns; the fit status chip reads like a booking status.",
+   "risk": "Familiar to every Indian student, but the CNF/RAC/WL codes could confuse first-timers unless every code is spelled out.",
+   "html": ".impeccable/mocks/decision/model-pick.html",
+   "htmlFrame": "390x844"
+  },
+  {
+   "id": "challenger-boarding",
+   "kind": "challenger",
+   "catalogId": "vernacular-ephemera-boarding-pass-and-gate-board",
+   "label": "Boarding Pass & Gate Board",
+   "verdict": "competitive",
+   "lineage": "airline boarding passes and departure boards",
+   "thesis": "Each role is a pass you hold, and the tracker is a gate board where a change stays lit until you've seen it.",
+   "palette": [
+    "#f2f2ee",
+    "#111418",
+    "#ffb000",
+    "#2f6f5e"
+   ],
+   "materials": [
+    "segmented pass",
+    "tabular gate board",
+    "one alert colour"
+   ],
+   "viewport": "Search results as stacked boarding passes; the tracker as a board whose changed rows hold amber.",
+   "case": "Wins on product clarity (a change that stays lit is exactly 'no silence'), but loses on identification: few 2nd-year students fly, and every one of them carries an ID card.",
+   "risk": "Can read as a travel app if the pass segments aren't filled with skills.",
+   "html": ".impeccable/mocks/decision/challenger-boarding.html",
+   "htmlFrame": "390x844"
+  },
+  {
+   "id": "challenger-ikeda",
+   "kind": "challenger",
+   "catalogId": "ikeda-datamatics",
+   "label": "Datamatics Field",
+   "verdict": "declined",
+   "lineage": "Ryoji Ikeda data installations",
+   "thesis": "Listings as a strobing black-and-white data field.",
+   "palette": [
+    "#000000",
+    "#ffffff"
+   ],
+   "materials": [
+    "barcode bars",
+    "monospace numerics"
+   ],
+   "viewport": "A barcode field with one role decoded at a time.",
+   "case": "Loses both axes: students don't see themselves here, and strobing hurts a beginner's clarity.",
+   "risk": "Hostile to first-time users.",
+   "kept": "Tabular-figure discipline for every number."
+  },
+  {
+   "id": "challenger-character",
+   "kind": "challenger",
+   "catalogId": "pop-culture-shelf-character-goods-catalog",
+   "label": "Character Goods Catalog",
+   "verdict": "declined",
+   "lineage": "ranked mascot catalogs",
+   "thesis": "Roles as a ranked cast with name plates.",
+   "palette": [
+    "#fde2e4",
+    "#cde7f0",
+    "#fff1c1",
+    "#ffffff"
+   ],
+   "materials": [
+    "pastel cells",
+    "name plates"
+   ],
+   "viewport": "A pastel grid of role mascots.",
+   "case": "Loses both axes: too playful for a career decision, and it hides requirements.",
+   "risk": "Trivialises the search.",
+   "kept": "Fixed personal furniture: the same fields in the same place on every card."
+  },
+  {
+   "id": "challenger-saville",
+   "kind": "challenger",
+   "catalogId": "brand-identity-canon-saville-catalog-sleeve",
+   "label": "Factory Catalog Sleeve",
+   "verdict": "declined",
+   "lineage": "Peter Saville sleeves for Factory Records",
+   "thesis": "Coded strips stand in for words.",
+   "palette": [
+    "#111111",
+    "#ffffff",
+    "#e4572e",
+    "#29a3a3"
+   ],
+   "materials": [
+    "matte black",
+    "hue-code strips"
+   ],
+   "viewport": "A black index of numbered roles.",
+   "case": "Loses both axes: coded labels are the opposite of plain language.",
+   "risk": "Obscures the fit label.",
+   "kept": "Nothing labelled twice."
+  },
+  {
+   "id": "challenger-emigre",
+   "kind": "challenger",
+   "catalogId": "emigre-bitmap-specimen",
+   "label": "Bitmap Type Specimen",
+   "verdict": "declined",
+   "lineage": "Emigre magazine",
+   "thesis": "Pixel type at poster scale.",
+   "palette": [
+    "#f5f3ec",
+    "#111111",
+    "#ff3b1f"
+   ],
+   "materials": [
+    "bitmap display type",
+    "halftone"
+   ],
+   "viewport": "A giant pixel headline over the listings.",
+   "case": "Loses both axes: it's a typographer's world, not a student's.",
+   "risk": "Hurts legibility on small phones.",
+   "kept": "A strict type scale, one family at fixed steps."
+  },
+  {
+   "id": "challenger-botanical",
+   "kind": "challenger",
+   "catalogId": "editorial-sequence-montage-botanical-folio-season",
+   "label": "Botanical Folio",
+   "verdict": "declined",
+   "lineage": "botanical growth-stage plates",
+   "thesis": "Applications grow through stages on fixed plates.",
+   "palette": [
+    "#f3ecd9",
+    "#3d6b35",
+    "#b3261e",
+    "#6b6b6b"
+   ],
+   "materials": [
+    "cream plates",
+    "sepia hairlines"
+   ],
+   "viewport": "Applications as plant stages.",
+   "case": "Loses both axes: the metaphor needs explaining, and cream plus serif is the default rut.",
+   "risk": "Precious and slow.",
+   "kept": "Stages on one shared baseline across every item."
+  }
+ ],
+ "reroll": {
+  "registers": [
+   "safer",
+   "bolder"
+  ]
+ },
+ "buildPath": {
+  "value": "code"
+ },
+ "canon": true,
+ "canonCard": {
+  "kind": "canon",
+  "label": "The category standard",
+  "thesis": "A clean job-board app like Internshala or LinkedIn, done at full craft.",
+  "palette": [
+   "#ffffff",
+   "#0f172a",
+   "#2563eb",
+   "#e2e8f0"
+  ],
+  "materials": [
+   "white cards",
+   "blue accent",
+   "company logos"
+  ],
+  "viewport": "A search bar, filter chips and a feed of white role cards with a fit chip.",
+  "risk": "Indistinguishable from every other portal by design.",
+  "html": ".impeccable/mocks/decision/canon.html",
+  "htmlFrame": "390x844"
+ },
+ "steer": true
+}
